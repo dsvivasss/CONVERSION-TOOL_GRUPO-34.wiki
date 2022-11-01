@@ -20,7 +20,14 @@
 [Segundo escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221031_232726-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
 
 # Arquitectura
-## Diagrama de contexto
+### Diagrama de contexto (Iteración 2)
+
+### Diagrama de componentes (Iteración 2)
+<img width="604" alt="NubeComponentes" src="https://user-images.githubusercontent.com/98785714/199160359-d884e36e-4a1a-413a-93db-4a68a7b12c24.png">
+
+### Diagrama de información (Iteración 2)
+
+## Diagrama de contexto (Iteración 1)
 ![convert_architecture-contexto](https://user-images.githubusercontent.com/99231350/197425605-c1d9b591-6308-45da-be2f-511c76d797ee.jpg)
 ## Diagrama de componentes
 ![convert_architecture-componentes](https://user-images.githubusercontent.com/99231350/197425807-1122dd72-83ff-4393-9310-8d45d95acd01.jpg)
