@@ -21,6 +21,7 @@
 
 # Arquitectura
 ### Diagrama de contexto (Iteración 2)
+<img width="512" alt="ContextNube" src="https://user-images.githubusercontent.com/98785714/199161900-8df74fb4-38c1-4c30-8380-c1a745122671.png">
 
 ### Diagrama de componentes (Iteración 2)
 <img width="604" alt="NubeComponentes" src="https://user-images.githubusercontent.com/98785714/199160359-d884e36e-4a1a-413a-93db-4a68a7b12c24.png">
