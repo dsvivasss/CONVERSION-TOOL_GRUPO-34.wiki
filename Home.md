@@ -4,6 +4,11 @@
 
 [Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EbDZbAdGO0FCn9ZQ_3t91vkBpv_6wxFXDq6BdiC-oLn66w?e=TfgWny)
 
+# Documentos entrega 2
+[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:p:/g/personal/m_olaya11_uniandes_edu_co/ERfJl2ULiEVAvwUF_aYM9bABVjUXGgt3sPp9j8gA2HeDjA?e=0psc1A)
+
+[Proyecto 1 entrega 2 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:p:/g/personal/m_olaya11_uniandes_edu_co/EbWKKPT0nblKtR9ALP5zcqkBr_tH0UpH6pb7P4LlCW4_qA?e=r1AHQw)
+
 # Video
 
 [Primer escenario de pruebas - On Premise](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_231432-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
