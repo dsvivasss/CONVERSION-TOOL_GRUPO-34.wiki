@@ -27,6 +27,8 @@
 <img width="604" alt="NubeComponentes" src="https://user-images.githubusercontent.com/98785714/199160359-d884e36e-4a1a-413a-93db-4a68a7b12c24.png">
 
 ### Diagrama de información (Iteración 2)
+![InformacionNube](https://user-images.githubusercontent.com/98785714/199162039-c9bc9011-83f5-43db-b98d-b6e5fdd318b4.jpeg)
+
 
 ### Diagrama de contexto (Iteración 1)
 ![convert_architecture-contexto](https://user-images.githubusercontent.com/99231350/197425605-c1d9b591-6308-45da-be2f-511c76d797ee.jpg)
