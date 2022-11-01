@@ -6,9 +6,11 @@
 
 # Video
 
-[Primer escenario de pruebas](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_231432-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
+[Primer escenario de pruebas - On Premise](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_231432-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
 
-[Segundo escenario de pruebas](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_233904-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
+[Segundo escenario de pruebas - On Premise](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_233904-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
+
+[Primer escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221031_212430-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
 
 # Arquitectura
 ## Diagrama de contexto
