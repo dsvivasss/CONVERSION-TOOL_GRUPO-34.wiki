@@ -17,7 +17,9 @@
 
 [Primer escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221031_212430-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
 
-[Segundo escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221031_232726-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
+[Segundo escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221031_232726-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
+
+[Tercer escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221101_000306-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
 
 # Arquitectura
 
