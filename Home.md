@@ -7,7 +7,7 @@
 # Documentos entrega 2
 [Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EWjndU4kr0RLuhzsXO0U-CMBUbynvXFKcgDGNolZXbUmkg?e=c3TrKB)
 
-[Proyecto 1 entrega 2 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:p:/g/personal/m_olaya11_uniandes_edu_co/EbWKKPT0nblKtR9ALP5zcqkBr_tH0UpH6pb7P4LlCW4_qA?e=r1AHQw)
+[Proyecto 1 entrega 2 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EXnyxfffqLpOgfGpKGE-ZZQBBZu2kS-Zsufk_4LJchp29Q?e=RrDXAv)
 
 # Video
 
