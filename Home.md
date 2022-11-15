@@ -9,7 +9,7 @@
 
 [Proyecto 1 entrega 2 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EXnyxfffqLpOgfGpKGE-ZZQBBZu2kS-Zsufk_4LJchp29Q?e=RrDXAv)
 
-#Documentos entrega 3
+# Documentos entrega 3
 
 
 # Video
