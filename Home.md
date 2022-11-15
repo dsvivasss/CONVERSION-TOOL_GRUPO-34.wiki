@@ -28,11 +28,13 @@
 
 ## Iteración 3
 ### Diagrama de contexto (Iteración 3)
+<img width="521" alt="Captura de pantalla 2022-11-15 a la(s) 12 39 29 a m" src="https://user-images.githubusercontent.com/98785714/201835668-7a4e0dcd-7169-4897-9608-8e94eac7d476.png">
 
 ### Diagrama de componentes (Iteración 3)
+<img width="821" alt="Captura de pantalla 2022-11-15 a la(s) 12 41 02 a m" src="https://user-images.githubusercontent.com/98785714/201835746-002e871d-0da9-4d0c-961e-3492781db944.png">
 
 ### Diagrama de información (Iteración 3)
-
+![InformacionNube](https://user-images.githubusercontent.com/98785714/199162039-c9bc9011-83f5-43db-b98d-b6e5fdd318b4.jpeg)
 
 ## Iteración 2
 ### Diagrama de contexto (Iteración 2)
