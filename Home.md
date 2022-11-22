@@ -15,7 +15,9 @@
 [Proyecto 1 entrega 3 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EZ2FcnUiMttGsSDDtyLPYLsBFUwMiCrtuGZRroxuxlLhqg?e=c6OMBf)
 
 # Documentos entrega 4
+[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EYhYldxNTrNBjT8ETuj7HR8BOODNe7aC-qqpXieFzmVHHw?e=sO4TbU)
 
+[Proyecto 1 entrega 4 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EdVmEzptk-9PqfYGsLwhoIABA2sw4qmZE5Yv7C5ySOs6jA?e=m9NLGY)
 
 # Video
 
@@ -32,6 +34,10 @@
 [Primer escenario de pruebas - Autoescalamiento en la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221115_021006-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
 
 [Introducción escenario de pruebas - Autoescalamiento worker y Pub/Sub](https://uniandes.sharepoint.com/:v:/s/ArquitecturasAgilesdeSoftware/EXwoIHTrQ6FGm3_SFIBLgUkB1gdXIaVj2xv-VAoKTASlrw?e=GJVD2O)
+
+[Primer escenario de pruebas - Autoescalamiento worker y Pub/Sub](https://uniandes.sharepoint.com/:v:/s/ArquitecturasAgilesdeSoftware/EdVOBQDSaGlHtLd_rhI1rBcBVamDV6LdHWKdqgU_0afbdw?e=eash8A)
+
+[Segundo escenario de pruebas - Autoescalamiento worker y Pub/Sub](https://uniandes.sharepoint.com/:v:/s/ArquitecturasAgilesdeSoftware/Efvfdf3OP0BMgzZJcWdf-nwBKPpj67LxprCYc7VoEDcBEw?e=9k1U7F)
 
 # Arquitectura
 
