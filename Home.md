@@ -35,6 +35,16 @@
 
 # Arquitectura
 
+## Iteración 4
+### Diagrama de contexto (Iteración 4)
+<img width="521" alt="Captura de pantalla 2022-11-15 a la(s) 12 39 29 a m" src="https://user-images.githubusercontent.com/98785714/201835668-7a4e0dcd-7169-4897-9608-8e94eac7d476.png">
+
+### Diagrama de componentes (Iteración 4)
+<img width="706" alt="Captura de pantalla 2022-11-22 a la(s) 12 40 12 a m" src="https://user-images.githubusercontent.com/98785714/203234447-43ae9d48-c3ab-4708-ae07-f581a83849bd.png">
+
+### Diagrama de información (Iteración 4)
+![InformacionNube](https://user-images.githubusercontent.com/98785714/199162039-c9bc9011-83f5-43db-b98d-b6e5fdd318b4.jpeg)
+
 ## Iteración 3
 ### Diagrama de contexto (Iteración 3)
 <img width="521" alt="Captura de pantalla 2022-11-15 a la(s) 12 39 29 a m" src="https://user-images.githubusercontent.com/98785714/201835668-7a4e0dcd-7169-4897-9608-8e94eac7d476.png">
