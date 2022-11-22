@@ -14,6 +14,9 @@
 
 [Proyecto 1 entrega 3 - Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/m_olaya11_uniandes_edu_co/EZ2FcnUiMttGsSDDtyLPYLsBFUwMiCrtuGZRroxuxlLhqg?e=c6OMBf)
 
+# Documentos entrega 4
+
+
 # Video
 
 [Primer escenario de pruebas - On Premise](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Sync%20Vinilos%20TSDC-20221024_231432-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
@@ -27,6 +30,8 @@
 [Tercer escenario de pruebas - Migración a la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221101_000306-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) 
 
 [Primer escenario de pruebas - Autoescalamiento en la nube](https://uniandes.sharepoint.com/sites/ArquitecturasAgilesdeSoftware/Documentos%20compartidos/Vinilos%20(Moviles)/Recordings/Vinilos%20(Moviles)-20221115_021006-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
+
+[Introducción escenario de pruebas - Autoescalamiento worker y Pub/Sub](https://uniandes.sharepoint.com/:v:/s/ArquitecturasAgilesdeSoftware/EXwoIHTrQ6FGm3_SFIBLgUkB1gdXIaVj2xv-VAoKTASlrw?e=GJVD2O)
 
 # Arquitectura
 
